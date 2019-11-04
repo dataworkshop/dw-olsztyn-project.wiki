@@ -9,12 +9,13 @@ Możliwe zastosowania:
 Poniżej dodawane będą informacje dotyczące przydatnych materiałów, źródeł, inspiracji oraz aktualnych postępów realizacji projektu.
 
 ## Operacyjne
-* Notatki ze spotkań
-* Mapa projektu
+* [Notatki ze spotkań](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Notatki-ze-spotka%C5%84)
+* [Mapa projektu](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Mapa-projektu)
 
 ## Materiały i źródła
-* Biblioteki
-* Tutoriale
+* [Biblioteki](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Biblioteki)
+* [Tutoriale](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Tutoriale)
+* [Inspiracje](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Inspiracje)
 
 ## FAQ
 * [Podstawy GIT](https://github.com/dataworkshop/dw-cracow-project/wiki/Podstawy-git)
