@@ -14,6 +14,7 @@ Poniżej dodawane będą informacje dotyczące przydatnych materiałów, źróde
 
 ## Materiały i źródła
 * [Biblioteki](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Biblioteki)
+* [Dane](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Dane)
 * [Tutoriale](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Tutoriale)
 * [Inspiracje](https://github.com/dataworkshop/dw-olsztyn-project/wiki/Inspiracje)
 
