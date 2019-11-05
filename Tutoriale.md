@@ -1,1 +1,2 @@
-![nothing here yet](https://i.imgflip.com/qz3zz.jpg)
+* [Introduction to Face Recognition](https://towardsdatascience.com/face-recognition-25f7421a2268)
+* [Face recognition with OpenCV, Python, and deep learning] (https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
