@@ -1,1 +1,2 @@
-![nothing here yet](https://i2.wp.com/www.carolynastfalk.com/wp-content/uploads/2015/06/patience_2014_01_31-22.jpg)
+[Machine Learning is Fun! Part 4: Modern Face Recognition with Deep Learning](https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78)
+[London Bar Using Facial Recognition to Stop Line Cutters](https://yellrobot.com/london-bar-facial-recognition-ai-underdog-datasparq/)
