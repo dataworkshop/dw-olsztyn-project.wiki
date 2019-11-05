@@ -1,2 +1,2 @@
 * [Introduction to Face Recognition](https://towardsdatascience.com/face-recognition-25f7421a2268)
-* [Face recognition with OpenCV, Python, and deep learning] (https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
+* [Face recognition with OpenCV Python and deep learning](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
