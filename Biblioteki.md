@@ -1,1 +1,2 @@
-![nothing here yet](http://freelancechristianity.com/wp-content/uploads/2016/08/hey-relax-buddy-im-working-on-it.jpg)
+* [OpenCV](https://opencv.org/)
+* [face_recognition](https://github.com/ageitgey/face_recognition)
