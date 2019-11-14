@@ -16,3 +16,6 @@ Dodatkowe elementy do rozważenia:
 * możliwość zapisu wszystkich znalezionych zdjęć do wskazanej lokalizacji (+ ew. resize do wspólnej rozdzielczości)
 * zmiana nazw plików na podstawie metadanych obrazu i porządkowanie chronologiczne
 * nienadzorowane klastrowanie (bez wzorca) i rozdzielenie do katalogów zdjęć poszczególnych osób
+
+### Praca domowa
+Przejść od początku do końca tutorial: [Face recognition with OpenCV, Python, and deep learning](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
