@@ -1,3 +1,23 @@
+## 2019-12-04
+### Cel spotkania:
+* zastosowanie rozwiązań z tutoriali pod nasze potrzeby
+* przetestowanie działania rozpoznawania twarzy na własnym datasecie
+
+Wspólnie omówiliśmy kod obejmujący etapy: <br>
+a) ładowania dowolnego zdjęcia jako input, <br>
+b) zlokalizowania na nim twarzy i utworzenia dla nich encodingów (jako wzorca do wyszukiwania), <br>
+c) wyszukania wszystkich zdjęć w wskazanej ścieżce, <br>
+d) powtórzenia tworzenia encodingów dla kolejnych plików datasetu i porównywania wektorów z wyszukiwanymi, <br>
+e) zwrócenia listy wszystkich zdjęć zawierających twarze znalezione w inpucie.
+
+Pierwszy problem, który napotkaliśmy wiąże się z dość dużymi wymaganiami sprzętowymi w przypadku wykorzystania modelu CNN do lokalizacji twarzy (powolne działanie bez GPU) i pracy na zdjęciach w pełnej rozdzielczości (potrzebna znacznie większa ilość pamięci). Jeśli program ma być stosunkowo uniwersalny i działać lokalnie na różnych maszynach następnym krokiem będzie zmiana rozmiaru obrazów "w locie" i sprawdzenie czy nie ucierpi na tym dokładność wyszukiwań. <br>
+Następnie zabierzemy się za testowanie na większych zbiorach (obecny, roboczy zestaw zawierał od 0 do 3 twarzy na wzorcu i kilkanaście zdjęć testowych) i tworzenie wersji .exe programu.
+
+### Praca domowa
+Fork repozytorium projektu, utworzenie środowiska z minimalnym zestawem bibliotek, uzupełnienie brakujących fragmentów kodu (resize, zrzut wyników) i sprawdzenie różnych wariantów input/dataset.  
+
+***
+
 ## 2019-11-13
 ### Cel spotkania:
 * ustalić podstawową funkcjonalność programu
