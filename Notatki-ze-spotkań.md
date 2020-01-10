@@ -1,3 +1,17 @@
+## 2020-01-07
+### Cel spotkania:
+* sprawdzenie nowej lokalizacji spotkań
+* przetestowanie detekcji twarzy na obrazie z kamery
+* porównanie wydajności używanego dotychczas modelu z alternatywnymi
+
+Od początku 2020 roku spotykamy się na Wydziale Nauk Technicznych Uniwersytety Warmińsko-Mazurskiego.<br>
+Na bazie tutoriali przygotowaliśmy skrypt do streamowania obrazu z kamery i zaznaczania obszarów wykrytych przez model twarzy. Dotychczasowy (używany przy zdjęciach) model działa wolniej i jest bardziej podatny na zmiany oświetlenia/pozycji twarzy, zatem jeśli pojawi się potrzeba wykorzystania czegoś wydajniejszego skorzystamy z alternatywnego (szczegóły [tutaj](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)).
+
+### Praca domowa
+Przetestowanie tworzenia/zapisu encodingów z live-video i czasu potrzebnego do porównania ich między sobą. 
+
+***
+
 ## 2019-12-04
 ### Cel spotkania:
 * zastosowanie rozwiązań z tutoriali pod nasze potrzeby
