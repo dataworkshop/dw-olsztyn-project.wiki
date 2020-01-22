@@ -1,3 +1,22 @@
+## 2020-01-21
+### Cel spotkania:
+* omówienie dotychczasowego kodu
+* ustalenie sposobu prezentacji działania programu
+* rozpisanie i rozdzielenie zadań do wykonania
+
+Model do detekcji i rozpoznawania twarzy radzi sobie z płynnym przetwarzaniem video streamowanego z YouTuba w rozdzielczości 720p na przeciętnym laptopie bez większego problemu. Przy pominięciu wyświetlania rezultatów na ekranie (chyba najbardziej obciążająca część działania!) jesteśmy w stanie przetwarzać obraz z kilku źródeł równolegle. <br>
+Ustaliliśmy, że ze względu na rozpoczynający się sezon wyborczy jako podsumowanie projektu przygotujemy aplikację śledzącą kilka głównych stacji telewizyjnych i rozpoznając przy tym obecność polityków różnych ugrupowań i kandydatów na prezydenta. Całość zbierzemy w interaktywnym raporcie dla porównania częstości pojawiania się różnych osób, wyłonienia sejmowych "gwiazd ekranu" i ew. różnic w czasie antenowym poszczególnych partii w zależności od stacji. <br> 
+Lista zadań na ten moment (może ulec modyfikacjom) i osób, które deklarowały zajęcie się nimi (oczywiście pomoc innych w każdym z punktów jest mile widziana):
+1. Przygotowanie opisanych zdjęć i encodingów twarzy jako bazy do rozpoznawania (Igor)
+2. Uruchomienie i konfiguracja maszyny do analizy video i bazy do gromadzenia wyników 
+3. Dostosowanie kodu do źródeł obrazu i sprawdzenie wydajności przy większej liczbie streamów (Łukasz)
+4. Przygotowanie apki z wizualizacjami wyników (Darek)
+
+### Praca domowa
+Sprawdzamy zasoby sprzętowe i dostępne online stacje telewizyjne. Przydadzą się też szelkie interesujące przykłady wizualizacji, które mogą być inspiracją do apki (prawdopodobnie w Dash-u). Nieobecnych na ostatnim spotkaniu zapraszamy do włączania się w wybrane/wszystkie zadania - pracy dla każdego wystarczy ;) 
+
+***
+
 ## 2020-01-07
 ### Cel spotkania:
 * sprawdzenie nowej lokalizacji spotkań
