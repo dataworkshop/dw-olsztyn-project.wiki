@@ -1,3 +1,19 @@
+## 2020-02-18
+### Cel spotkania:
+* update postępów projektowych
+* live-demo działania programu (gotowych części)
+* prezentacja dotychczasowych rezultatów
+* ustalenie zakresu danych i szczegółów wizualizacji w aplikacji
+
+Ze względu na problemy z rozpoznawaniem niektórych twarzy powiększyliśmy zbiór danych kandydatów na prezydenta (ok. 10 zdjęć/os.), co pozwoliło znacznie poprawić wyniki ([testowe nagranie](https://drive.google.com/file/d/1DE4cV2yhn7uJy2yW7NKEzOZY8PDrTfXA/view?usp=sharing)). <br>
+Strumienie video są pobierane przez tuner i Raspberry (obecnie TVP1, Polsat, TVN) i przetwarzane do kilkunastu klatek/s. Informacja o wykryciu danego kandydata zapisywana jest do bazy (MySQL), która posłuży do zasilenia aplikacji (Dash/Heroku).
+Wspólnymi siłami wybraliśmy obszary, które chcemy pokazać w apce, pozostawiając możliwość dodania kolejnych modułów w razie potrzeby. Oprócz przygotowania wizualizacji planowane jest późniejsze wykorzystanie zgromaszonych danych np. podczas organizowanych warsztatów.
+
+### Praca domowa
+Dopracować funkcjonalności związane z zapisem danych i rozpocząć budowanie bazy. 
+
+***
+
 ## 2020-01-21
 ### Cel spotkania:
 * omówienie dotychczasowego kodu
